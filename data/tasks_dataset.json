@@ -1,0 +1,204 @@
+{
+  "Creative Tasks": [
+    {
+      "name": "Brainstorm new feature ideas",
+      "description": "Generate innovative ideas for product improvements",
+      "duration": "30-60 minutes",
+      "energy_level": "high"
+    },
+    {
+      "name": "Design mockups or prototypes",
+      "description": "Create visual designs for upcoming projects",
+      "duration": "60-90 minutes",
+      "energy_level": "high"
+    },
+    {
+      "name": "Write creative content",
+      "description": "Blog posts, marketing copy, or documentation",
+      "duration": "45-90 minutes",
+      "energy_level": "medium"
+    },
+    {
+      "name": "Ideate solutions to challenges",
+      "description": "Creative problem-solving session",
+      "duration": "30-45 minutes",
+      "energy_level": "high"
+    }
+  ],
+  "Analytical Tasks": [
+    {
+      "name": "Data analysis and reporting",
+      "description": "Analyze metrics and create reports",
+      "duration": "60-120 minutes",
+      "energy_level": "high"
+    },
+    {
+      "name": "Code review",
+      "description": "Review team member's code for quality",
+      "duration": "30-60 minutes",
+      "energy_level": "medium"
+    },
+    {
+      "name": "Bug investigation",
+      "description": "Debug and troubleshoot technical issues",
+      "duration": "45-90 minutes",
+      "energy_level": "high"
+    },
+    {
+      "name": "Performance optimization",
+      "description": "Optimize system performance and efficiency",
+      "duration": "60-120 minutes",
+      "energy_level": "high"
+    }
+  ],
+  "Routine Tasks": [
+    {
+      "name": "Email management",
+      "description": "Respond to emails and organize inbox",
+      "duration": "20-30 minutes",
+      "energy_level": "low"
+    },
+    {
+      "name": "Update documentation",
+      "description": "Maintain and update project documentation",
+      "duration": "30-45 minutes",
+      "energy_level": "low"
+    },
+    {
+      "name": "File organization",
+      "description": "Organize files and digital workspace",
+      "duration": "20-30 minutes",
+      "energy_level": "low"
+    },
+    {
+      "name": "Time tracking and logging",
+      "description": "Update timesheets and project logs",
+      "duration": "15-20 minutes",
+      "energy_level": "low"
+    }
+  ],
+  "Collaborative Tasks": [
+    {
+      "name": "Team meeting",
+      "description": "Participate in team discussions and planning",
+      "duration": "30-60 minutes",
+      "energy_level": "medium"
+    },
+    {
+      "name": "Pair programming",
+      "description": "Collaborate on code with a teammate",
+      "duration": "60-90 minutes",
+      "energy_level": "high"
+    },
+    {
+      "name": "Knowledge sharing session",
+      "description": "Share expertise with team members",
+      "duration": "30-45 minutes",
+      "energy_level": "medium"
+    },
+    {
+      "name": "Client presentation",
+      "description": "Present work or updates to stakeholders",
+      "duration": "30-60 minutes",
+      "energy_level": "high"
+    }
+  ],
+  "Independent Tasks": [
+    {
+      "name": "Deep work session",
+      "description": "Focus on complex individual tasks",
+      "duration": "90-120 minutes",
+      "energy_level": "high"
+    },
+    {
+      "name": "Research and learning",
+      "description": "Learn new technologies or methodologies",
+      "duration": "60-90 minutes",
+      "energy_level": "medium"
+    },
+    {
+      "name": "Writing technical specs",
+      "description": "Create detailed technical documentation",
+      "duration": "60-90 minutes",
+      "energy_level": "medium"
+    },
+    {
+      "name": "Personal project work",
+      "description": "Work on individual initiatives",
+      "duration": "45-90 minutes",
+      "energy_level": "medium"
+    }
+  ],
+  "Physical Tasks": [
+    {
+      "name": "Walking meeting",
+      "description": "Conduct meeting while walking",
+      "duration": "15-30 minutes",
+      "energy_level": "medium"
+    },
+    {
+      "name": "Workspace organization",
+      "description": "Organize physical workspace",
+      "duration": "20-30 minutes",
+      "energy_level": "low"
+    },
+    {
+      "name": "Equipment setup",
+      "description": "Set up or configure physical equipment",
+      "duration": "30-45 minutes",
+      "energy_level": "medium"
+    }
+  ],
+  "Learning Tasks": [
+    {
+      "name": "Online course module",
+      "description": "Complete training or course material",
+      "duration": "30-60 minutes",
+      "energy_level": "medium"
+    },
+    {
+      "name": "Tutorial or workshop",
+      "description": "Follow guided learning materials",
+      "duration": "45-90 minutes",
+      "energy_level": "medium"
+    },
+    {
+      "name": "Read technical articles",
+      "description": "Stay updated with industry trends",
+      "duration": "20-30 minutes",
+      "energy_level": "low"
+    }
+  ],
+  "Break/Wellness": [
+    {
+      "name": "Short break",
+      "description": "5-10 minute rest and recharge",
+      "duration": "5-10 minutes",
+      "energy_level": "restorative"
+    },
+    {
+      "name": "Meditation or mindfulness",
+      "description": "Practice stress reduction techniques",
+      "duration": "10-20 minutes",
+      "energy_level": "restorative"
+    },
+    {
+      "name": "Walk outside",
+      "description": "Get fresh air and movement",
+      "duration": "15-20 minutes",
+      "energy_level": "restorative"
+    },
+    {
+      "name": "Social chat",
+      "description": "Casual conversation with colleagues",
+      "duration": "10-15 minutes",
+      "energy_level": "restorative"
+    },
+    {
+      "name": "Stretching exercises",
+      "description": "Physical wellness break",
+      "duration": "10-15 minutes",
+      "energy_level": "restorative"
+    }
+  ]
+}
